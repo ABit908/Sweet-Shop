@@ -1,0 +1,71 @@
+:root {
+  --color-primary: #FF6347;
+  --color-secondary: #FF8E4E;
+  --color-accent: #FFD2A5;
+  --color-success: #52B788;
+  --color-danger: #C0392B;
+
+  --color-text: #2C3E50;
+  --color-light-text: #7f8c8d;
+  --color-white: #ffffff;
+
+  --font-display: 'Poppins', Arial, sans-serif;
+  --font-body: 'Inter', Verdana, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-body);
+  background: linear-gradient(
+    135deg,
+    #fff5ec 0%,
+    #ffe8d6 50%,
+    #fffaf3 100%
+  );
+  color: var(--color-text);
+  min-height: 100vh;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 20px;
+}
+
+/* Buttons */
+.btn {
+  padding: 10px 22px;
+  border: none;
+  border-radius: 999px;
+  cursor: pointer;
+  font-weight: 700;
+  font-size: 14px;
+  text-transform: uppercase;
+  transition: all 0.25s ease;
+}
+
+.btn-primary {
+  background: var(--color-primary);
+  color: var(--color-white);
+}
+
+.btn-primary:hover {
+  background: #e55338;
+  transform: translateY(-2px);
+}
+
+.btn-secondary {
+  background: var(--color-secondary);
+  color: var(--color-white);
+}

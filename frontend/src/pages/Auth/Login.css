@@ -1,0 +1,74 @@
+/* frontend/src/pages/Auth/Login.css */
+
+.auth-page {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 60px 20px;
+    flex-grow: 1;
+}
+
+.auth-card {
+    background: var(--color-white);
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+}
+
+.auth-card h2 {
+    color: var(--color-primary); /* Tomato Red Header */
+    margin-bottom: 25px;
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.form-group {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: var(--color-text);
+}
+
+.form-group input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 16px;
+    transition: border-color 0.3s ease;
+}
+
+.form-group input:focus {
+    border-color: var(--color-primary); /* Tomato Red Focus */
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(255, 99, 71, 0.2);
+}
+
+.error-message {
+    color: var(--color-danger);
+    margin-top: 15px;
+    font-weight: 500;
+}
+
+.link-text {
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+.link-text a {
+    color: var(--color-secondary);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.link-text a:hover {
+    text-decoration: underline;
+}
